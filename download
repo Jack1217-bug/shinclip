@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+ffmpeg.exe
+ffprobe.exe
+*.mp4
+*.mov
+*.mkv
+*_vertical*.mp4
+.DS_Store
